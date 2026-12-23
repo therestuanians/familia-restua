@@ -17,7 +17,6 @@ html, body {
     justify-content: center;
     align-items: center;
     background-image: url('xmasbg.png');
-    opacity: 0.5;
     background-size: cover; /* Cover the entire element */
     background-position: center; /* Center the background image */
     text-align: center;
